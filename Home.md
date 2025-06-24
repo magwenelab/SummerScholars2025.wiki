@@ -1,0 +1,13 @@
+## Tasks to complete before the first workshop session
+
+* Install the latest versions of R, RStudio, and Quarto on your computer.
+
+  * The latest version of R can be downloaded from: https://cran.r-project.org/index.html
+
+  * RStudio is a convenient GUI “front end” for working with R. You can download the free, open-source version of “RStudio Desktop” from this link: https://posit.co/download/rstudio-desktop/
+
+  * Quarto is a publishing system to make nice reports to share your R code. Download it from this link: https://quarto.org/docs/get-started/
+
+    As of June 2025 the latest version of R is 4.5.1, the latest version of RStudio is 2025.05.1+513, and the latest version of Quarto is 1.7.32. If you have much older version of these tools already on your computer, make sure to update to these most recent versions.
+
+* Read “Introduction to R and RStudio” in the Software Carpentry lesson [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html)
