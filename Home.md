@@ -11,3 +11,10 @@
     As of June 2025 the latest version of R is 4.5.1, the latest version of RStudio is 2025.05.1+513, and the latest version of Quarto is 1.7.32. If you have much older version of these tools already on your computer, make sure to update to these most recent versions.
 
 * Read “Introduction to R and RStudio” in the Software Carpentry lesson [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html)
+
+
+## Workshop Session 01
+
+* [Titanic Data Story](https://bio304-class.github.io/bio304-book/data-story-women-and-children-first-on-the-titanic.html#extending-the-logistic-regression-model-to-consider-class-age-sex-and-survival)
+
+* [titanic_data.csv](https://github.com/bio304-class/bio304-course-notes/blob/master/datasets/titanic_data.csv)
