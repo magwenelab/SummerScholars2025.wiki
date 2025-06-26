@@ -15,6 +15,6 @@
 
 ## Workshop Session 01
 
-* [Titanic Data Story](https://bio304-class.github.io/bio304-book/data-story-women-and-children-first-on-the-titanic.html#extending-the-logistic-regression-model-to-consider-class-age-sex-and-survival)
+* [Titanic Data Story](https://bio304-class.github.io/bio304-book/data-story-women-and-children-first-on-the-titanic.html)
 
 * [titanic_data.csv](https://github.com/bio304-class/bio304-course-notes/blob/master/datasets/titanic_data.csv)
