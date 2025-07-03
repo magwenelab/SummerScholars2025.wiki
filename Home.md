@@ -18,3 +18,11 @@
 * [Titanic Data Story](https://bio304-class.github.io/bio304-book/data-story-women-and-children-first-on-the-titanic.html)
 
 * [titanic_data.csv](https://github.com/bio304-class/bio304-course-notes/blob/master/datasets/titanic_data.csv)
+
+## Workshop Session 02
+
+* [scerevisiae.tsv](https://github.com/magwenelab/SummerScholars2024-data/blob/main/scerevisiae.tsv) -- A TSV file derived from the *Saccharomyces cerevisiae* (budding yeast) genome annotation
+
+* [sizes_genes.csv](https://github.com/magwenelab/SummerScholars2024-data/blob/main/size_genes.csv) -- A CSV file with information on the relationship between genome size and gene number for a small sample of organisms
+
+
