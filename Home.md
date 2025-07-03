@@ -26,3 +26,7 @@
 * [sizes_genes.csv](https://github.com/magwenelab/SummerScholars2024-data/blob/main/size_genes.csv) -- A CSV file with information on the relationship between genome size and gene number for a small sample of organisms
 
 
+## Interested in a deeper intro to R?
+
+See the [notes from our summer 2024 4-part workshop](https://magwenelab.github.io/SummerScholars2024/)
+
